@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boutique Club | The Art of Getting Dressed</title>
+    <meta
+      name="description"
+      content="Boutique Club is a contemporary fashion, beauty and accessories boutique. Curated collections, art-directed and made to be worn."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.pexels.com" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="https://images.pexels.com/photos/11414399/pexels-photo-11414399.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      fetchpriority="high"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- Tailwind CSS (CDN, classroom mode). This is the only <script> element in the project. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+
+  <body class="bg-ivory text-espresso antialiased">
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- A. Announcement bar -->
+    <div class="announce bg-espresso text-ivory">
+      <p class="mx-auto max-w-[1440px] px-4 py-2.5 text-center label-xs">
+        Complimentary worldwide shipping on orders over $150
+        <span class="mx-2 text-terracotta" aria-hidden="true"
+          ><i class="fa-solid fa-circle text-[4px] align-middle"></i
+        ></span>
+        Autumn Edit now open
+      </p>
+    </div>
+
+    <!-- B. Header -->
+    <header class="site-header sticky top-0 z-50">
+      <div
+        class="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-4 py-3 md:px-8"
+      >
+        <nav aria-label="Primary" class="hidden flex-1 lg:block">
+          <ul class="flex items-center gap-8 label-sm">
+            <li><a class="nav-link" href="#new-arrivals">New In</a></li>
+            <li><a class="nav-link" href="#collections">Collections</a></li>
+            <li><a class="nav-link" href="#journal">Journal</a></li>
+            <li><a class="nav-link" href="#edit">The Edit</a></li>
+            <li><a class="nav-link nav-link-sale" href="#sale">Sale</a></li>
+          </ul>
+        </nav>
+
+        <details class="mobile-menu lg:hidden">
+          <summary aria-label="Open menu">
+            <i
+              class="fa-solid fa-bars-staggered icon-open"
+              aria-hidden="true"
+            ></i>
+            <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
+          </summary>
+          <nav aria-label="Mobile" class="mobile-panel">
+            <ul>
+              <li><a href="#new-arrivals">New In</a></li>
+              <li><a href="#collections">Collections</a></li>
+              <li><a href="#journal">Journal</a></li>
+              <li><a href="#edit">The Edit</a></li>
+              <li><a href="#sale">Sale</a></li>
+              <li><a href="#newsletter">Newsletter</a></li>
+            </ul>
+          </nav>
+        </details>
+
+        <a
+          href="#top"
+          id="top"
+          class="brand-mark text-center"
+          aria-label="Boutique Club, home"
+        >
+          <span
+            class="font-display text-[1.35rem] tracking-[0.28em] sm:text-2xl"
+            >BOUTIQUE</span
+          >
+          <span class="brand-sub">CLUB</span>
+        </a>
+
+        <div class="flex flex-1 items-center justify-end gap-1 sm:gap-2">
+          <a
+            href="#newsletter"
+            class="icon-btn"
+            aria-label="Search the boutique"
+            ><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i
+          ></a>
+          <a
+            href="#new-arrivals"
+            class="icon-btn hidden sm:inline-flex"
+            aria-label="Wishlist"
+            ><i class="fa-regular fa-heart" aria-hidden="true"></i
+          ></a>
+          <a
+            href="#new-arrivals"
+            class="icon-btn relative"
+            aria-label="Shopping bag, 0 items"
+          >
+            <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+            <span class="bag-dot" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- C. Hero campaign banner -->
+      <section
+        class="hero relative isolate overflow-hidden bg-espresso text-ivory"
+        aria-labelledby="hero-title"
+      >
+        <img
+          class="hero-img absolute inset-0 -z-10 h-full w-full object-cover"
+          src="https://images.pexels.com/photos/37719874/pexels-photo-37719874.jpeg?auto=compress&cs=tinysrgb&w=1200"
+          srcset="
+            https://images.pexels.com/photos/37719874/pexels-photo-37719874.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+            https://images.pexels.com/photos/37719874/pexels-photo-37719874.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+            https://images.pexels.com/photos/37719874/pexels-photo-37719874.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+          "
+          sizes="100vw"
+          width="1200"
+          height="1500"
+          loading="eager"
+          fetchpriority="high"
+          alt="Fashion model in an editorial portrait wearing a sculpted autumn look"
+        />
+        <div class="hero-shade absolute inset-0 -z-10" aria-hidden="true"></div>
+
+        <div
+          class="mx-auto flex min-h-[78svh] max-w-[1440px] flex-col justify-end px-5 pb-12 pt-24 sm:px-8 md:min-h-[88svh] md:pb-20"
+        >
+          <p class="label-xs rise rise-1 flex items-center gap-3">
+            <span class="inline-block h-px w-10 bg-blush"></span> Autumn /
+            Winter Campaign
+          </p>
+          <h1
+            id="hero-title"
+            class="font-display rise rise-2 mt-5 max-w-[11ch] text-[clamp(3.1rem,11vw,9rem)] leading-[0.92] tracking-tight"
+          >
+            The new shape of <em class="text-blush">style.</em>
+          </h1>
+          <div
+            class="rise rise-3 mt-8 flex flex-col gap-8 md:flex-row md:items-end md:justify-between"
+          >
+            <p
+              class="max-w-md text-base leading-relaxed text-ivory/85 sm:text-lg"
+            >
+              Longer lines, softer tailoring and colour taken from the street at
+              dusk. Forty pieces, cut to move with you from morning meetings to
+              midnight.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#new-arrivals" class="btn btn-light"
+                >Shop the campaign
+                <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i
+              ></a>
+              <a href="#journal" class="btn-text text-ivory">Read the story</a>
+            </div>
+          </div>
+        </div>
+        <p class="side-label label-xs hidden lg:block" aria-hidden="true">
+          Look 01 &nbsp;/&nbsp; AW26
+        </p>
+      </section>
+
+      <!-- D. Trust strip -->
+      <section
+        aria-label="Boutique Club promises"
+        class="border-b border-espresso/10 bg-sand/60"
+      >
+        <ul
+          class="mx-auto grid max-w-[1440px] grid-cols-2 gap-x-4 gap-y-6 px-5 py-8 sm:px-8 lg:grid-cols-4"
+        >
+          <li class="trust">
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+            <div>
+              <h2 class="trust-title">Curated collections</h2>
+              <p>Every piece chosen by our buyers, never bulk-ordered.</p>
+            </div>
+          </li>
+          <li class="trust">
+            <i class="fa-solid fa-gem" aria-hidden="true"></i>
+            <div>
+              <h2 class="trust-title">Quality materials</h2>
+              <p>Wool, silk, leather and cotton that age well.</p>
+            </div>
+          </li>
+          <li class="trust">
+            <i class="fa-solid fa-gift" aria-hidden="true"></i>
+            <div>
+              <h2 class="trust-title">Thoughtful packaging</h2>
+              <p>Recycled tissue and a box worth keeping.</p>
+            </div>
+          </li>
+          <li class="trust">
+            <i class="fa-solid fa-earth-americas" aria-hidden="true"></i>
+            <div>
+              <h2 class="trust-title">Worldwide delivery</h2>
+              <p>Tracked shipping to more than 80 countries.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- E. New arrivals -->
+      <section
+        id="new-arrivals"
+        class="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28"
+        aria-labelledby="arrivals-title"
+      >
+        <div
+          class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
+        >
+          <div>
+            <p class="label-xs text-terracotta">Just landed</p>
+            <h2
+              id="arrivals-title"
+              class="font-display mt-3 text-[clamp(2.2rem,5.5vw,4.5rem)] leading-none"
+            >
+              New <em>arrivals</em>
+            </h2>
+          </div>
+          <p class="max-w-sm text-taupe-d">
+            Four pieces we have not stopped wearing since they arrived in the
+            studio.
+          </p>
+        </div>
+
+        <div
+          class="mt-12 grid grid-cols-2 gap-x-4 gap-y-12 lg:grid-cols-4 lg:gap-x-6"
+        >
+          <article class="product">
+            <div class="product-media aspect-[4/5]">
+              <img
+                src="https://images.pexels.com/photos/1808785/pexels-photo-1808785.png?auto=compress&cs=tinysrgb&w=700"
+                srcset="
+                  https://images.pexels.com/photos/1808785/pexels-photo-1808785.png?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/1808785/pexels-photo-1808785.png?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/1808785/pexels-photo-1808785.png?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 25vw, 50vw"
+                width="700"
+                height="875"
+                loading="lazy"
+                alt="Model in the Atelier coat, a long tailored silhouette"
+              />
+              <span class="tag tag-new">New</span>
+              <label class="wish"
+                ><input
+                  type="checkbox"
+                  aria-label="Save Atelier Coat to wishlist" /><i
+                  class="fa-regular fa-heart"
+                  aria-hidden="true"
+                ></i
+                ><i class="fa-solid fa-heart" aria-hidden="true"></i
+              ></label>
+              <a href="#new-arrivals" class="quick-add"
+                >Quick view <i class="fa-solid fa-plus" aria-hidden="true"></i
+              ></a>
+            </div>
+            <h3 class="product-name">Atelier Coat</h3>
+            <p class="product-desc">Double-faced wool, cut long and lean.</p>
+            <p class="product-price">$420</p>
+          </article>
+
+          <article class="product lg:mt-14">
+            <div class="product-media aspect-[4/5]">
+              <img
+                src="https://images.pexels.com/photos/5822673/pexels-photo-5822673.jpeg?auto=compress&cs=tinysrgb&w=700"
+                srcset="
+                  https://images.pexels.com/photos/5822673/pexels-photo-5822673.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/5822673/pexels-photo-5822673.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/5822673/pexels-photo-5822673.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 25vw, 50vw"
+                width="700"
+                height="875"
+                loading="lazy"
+                alt="Model wearing the Dusk Slip Dress in a studio portrait"
+              />
+              <span class="tag tag-best">Bestseller</span>
+              <label class="wish"
+                ><input
+                  type="checkbox"
+                  aria-label="Save Dusk Slip Dress to wishlist" /><i
+                  class="fa-regular fa-heart"
+                  aria-hidden="true"
+                ></i
+                ><i class="fa-solid fa-heart" aria-hidden="true"></i
+              ></label>
+              <a href="#new-arrivals" class="quick-add"
+                >Quick view <i class="fa-solid fa-plus" aria-hidden="true"></i
+              ></a>
+            </div>
+            <h3 class="product-name">Dusk Slip Dress</h3>
+            <p class="product-desc">Bias-cut satin that moves like water.</p>
+            <p class="product-price">$265</p>
+          </article>
+
+          <article class="product">
+            <div class="product-media aspect-[4/5]">
+              <img
+                src="https://images.pexels.com/photos/12407305/pexels-photo-12407305.jpeg?auto=compress&cs=tinysrgb&w=700"
+                srcset="
+                  https://images.pexels.com/photos/12407305/pexels-photo-12407305.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/12407305/pexels-photo-12407305.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/12407305/pexels-photo-12407305.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 25vw, 50vw"
+                width="700"
+                height="875"
+                loading="lazy"
+                alt="Model in the Terra Knit, a close editorial crop"
+              />
+              <span class="tag tag-new">New</span>
+              <label class="wish"
+                ><input
+                  type="checkbox"
+                  aria-label="Save Terra Knit to wishlist" /><i
+                  class="fa-regular fa-heart"
+                  aria-hidden="true"
+                ></i
+                ><i class="fa-solid fa-heart" aria-hidden="true"></i
+              ></label>
+              <a href="#new-arrivals" class="quick-add"
+                >Quick view <i class="fa-solid fa-plus" aria-hidden="true"></i
+              ></a>
+            </div>
+            <h3 class="product-name">Terra Knit</h3>
+            <p class="product-desc">Merino rib in a warm clay tone.</p>
+            <p class="product-price">$185</p>
+          </article>
+
+          <article class="product lg:mt-14">
+            <div class="product-media aspect-[4/5]">
+              <img
+                src="https://images.pexels.com/photos/20629025/pexels-photo-20629025.jpeg?auto=compress&cs=tinysrgb&w=700"
+                srcset="
+                  https://images.pexels.com/photos/20629025/pexels-photo-20629025.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/20629025/pexels-photo-20629025.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/20629025/pexels-photo-20629025.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 25vw, 50vw"
+                width="700"
+                height="875"
+                loading="lazy"
+                alt="Model wearing the Monolith Set in a dramatic pose"
+              />
+              <span class="tag tag-best">Bestseller</span>
+              <label class="wish"
+                ><input
+                  type="checkbox"
+                  aria-label="Save Monolith Set to wishlist" /><i
+                  class="fa-regular fa-heart"
+                  aria-hidden="true"
+                ></i
+                ><i class="fa-solid fa-heart" aria-hidden="true"></i
+              ></label>
+              <a href="#new-arrivals" class="quick-add"
+                >Quick view <i class="fa-solid fa-plus" aria-hidden="true"></i
+              ></a>
+            </div>
+            <h3 class="product-name">Monolith Set</h3>
+            <p class="product-desc">Two-piece tailoring in matte crepe.</p>
+            <p class="product-price">$340</p>
+          </article>
+        </div>
+        <p class="mt-10 text-xs text-taupe-d">
+          Demo storefront: prices and products are illustrative, and the heart
+          toggles are visual only.
+        </p>
+      </section>
+
+      <!-- F. Shop by collection -->
+      <section
+        id="collections"
+        class="bg-espresso py-20 text-ivory md:py-28"
+        aria-labelledby="collections-title"
+      >
+        <div class="mx-auto max-w-[1440px] px-5 sm:px-8">
+          <h2
+            id="collections-title"
+            class="font-display text-[clamp(2.2rem,5.5vw,4.5rem)] leading-none"
+          >
+            Shop by <em class="text-blush">collection</em>
+          </h2>
+
+          <div class="mt-12 grid gap-4 md:grid-cols-12 md:gap-5">
+            <a
+              href="#collections"
+              class="collection md:col-span-7 md:row-span-2"
+            >
+              <img
+                src="https://images.pexels.com/photos/33717121/pexels-photo-33717121.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                srcset="
+                  https://images.pexels.com/photos/33717121/pexels-photo-33717121.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/33717121/pexels-photo-33717121.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/33717121/pexels-photo-33717121.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:768px) 58vw, 100vw"
+                width="1000"
+                height="1250"
+                loading="lazy"
+                alt="Woman posing on a city bridge in a confident womenswear look"
+                class="pos-top"
+              />
+              <div class="collection-copy">
+                <span class="label-xs">128 pieces</span>
+                <h3 class="font-display text-4xl md:text-6xl">Womenswear</h3>
+                <span class="btn-text"
+                  >Explore
+                  <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i
+                ></span>
+              </div>
+            </a>
+            <a
+              href="#collections"
+              class="collection aspect-[16/11] md:col-span-5 md:aspect-auto md:min-h-[300px]"
+            >
+              <img
+                src="https://images.pexels.com/photos/7834583/pexels-photo-7834583.jpeg?auto=compress&cs=tinysrgb&w=900"
+                srcset="
+                  https://images.pexels.com/photos/7834583/pexels-photo-7834583.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/7834583/pexels-photo-7834583.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/7834583/pexels-photo-7834583.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:768px) 40vw, 100vw"
+                width="900"
+                height="600"
+                loading="lazy"
+                alt="Man in a striped shirt, relaxed menswear styling"
+                class="pos-top"
+              />
+              <div class="collection-copy">
+                <span class="label-xs">74 pieces</span>
+                <h3 class="font-display text-4xl md:text-5xl">Menswear</h3>
+                <span class="btn-text"
+                  >Explore
+                  <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i
+                ></span>
+              </div>
+            </a>
+            <div class="grid grid-cols-2 gap-4 md:col-span-5 md:gap-5">
+              <a href="#accessories" class="collection aspect-square">
+                <img
+                  src="https://images.pexels.com/photos/27008317/pexels-photo-27008317.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  srcset="
+                    https://images.pexels.com/photos/27008317/pexels-photo-27008317.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                    https://images.pexels.com/photos/27008317/pexels-photo-27008317.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                    https://images.pexels.com/photos/27008317/pexels-photo-27008317.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                  "
+                  sizes="(min-width:768px) 20vw, 50vw"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  alt="Close editorial detail with accessories"
+                />
+                <div class="collection-copy">
+                  <h3 class="font-display text-2xl md:text-3xl">Accessories</h3>
+                  <span class="btn-text">Explore</span>
+                </div>
+              </a>
+              <a href="#accessories" class="collection aspect-square">
+                <img
+                  src="https://images.pexels.com/photos/1459920/pexels-photo-1459920.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  srcset="
+                    https://images.pexels.com/photos/1459920/pexels-photo-1459920.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                    https://images.pexels.com/photos/1459920/pexels-photo-1459920.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                    https://images.pexels.com/photos/1459920/pexels-photo-1459920.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                  "
+                  sizes="(min-width:768px) 20vw, 50vw"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  alt="Beauty portrait with a soft editorial finish"
+                  class="pos-top"
+                />
+                <div class="collection-copy">
+                  <h3 class="font-display text-2xl md:text-3xl">Beauty</h3>
+                  <span class="btn-text">Explore</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. Editorial feature -->
+      <section
+        id="journal"
+        class="grid md:grid-cols-2"
+        aria-labelledby="journal-title"
+      >
+        <figure
+          class="relative min-h-[70svh] overflow-hidden bg-sand md:min-h-[88svh]"
+        >
+          <img
+            src="https://images.pexels.com/photos/17459717/pexels-photo-17459717.jpeg?auto=compress&cs=tinysrgb&w=1100"
+            srcset="
+              https://images.pexels.com/photos/17459717/pexels-photo-17459717.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+              https://images.pexels.com/photos/17459717/pexels-photo-17459717.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+              https://images.pexels.com/photos/17459717/pexels-photo-17459717.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+            "
+            sizes="(min-width:768px) 50vw, 100vw"
+            width="1100"
+            height="1400"
+            loading="lazy"
+            alt="Full-length editorial fashion photograph from the Journal feature"
+            class="absolute inset-0 h-full w-full object-cover pos-top"
+          />
+          <figcaption
+            class="absolute bottom-4 left-4 bg-ivory/90 px-3 py-1.5 label-xs"
+          >
+            Photographed for Boutique Club
+          </figcaption>
+        </figure>
+        <div
+          class="flex flex-col justify-center bg-blush/60 px-6 py-16 sm:px-12 lg:px-20"
+        >
+          <p class="label-xs text-terracotta">The Journal</p>
+          <h2
+            id="journal-title"
+            class="font-display mt-4 text-[clamp(2.4rem,5vw,4.6rem)] leading-[1.02]"
+          >
+            Dressing is the first thing <em>you make</em> each day.
+          </h2>
+          <p class="mt-7 max-w-lg leading-relaxed text-espresso/80">
+            We started Boutique Club because getting dressed should feel like
+            authorship, not obligation. Our buyers work season by season with
+            small ateliers, choosing pieces that hold their shape and invite a
+            point of view.
+          </p>
+          <p class="mt-4 max-w-lg leading-relaxed text-espresso/80">
+            Wear the coat with the trainers. Pair the slip with the knit. Make
+            the rules yours.
+          </p>
+          <div class="mt-9">
+            <a href="#edit" class="btn btn-dark"
+              >Read the story
+              <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Curated edit -->
+      <section
+        id="edit"
+        class="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28"
+        aria-labelledby="edit-title"
+      >
+        <div class="grid gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
+            <p class="label-xs text-terracotta">The Edit</p>
+            <h2
+              id="edit-title"
+              class="font-display mt-3 text-[clamp(2.2rem,4.5vw,4rem)] leading-none"
+            >
+              Five looks for <em>golden hour</em>
+            </h2>
+            <p class="mt-6 text-espresso/75">
+              An outfit board for the in-between light: layered, tonal and a
+              little undone.
+            </p>
+            <ul class="mt-8 space-y-3 border-t border-espresso/15 pt-6 text-sm">
+              <li class="flex items-center justify-between">
+                <span>Atelier Coat</span><span class="text-taupe-d">$420</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span>Terra Knit</span><span class="text-taupe-d">$185</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span>Dusk Slip Dress</span
+                ><span class="text-taupe-d">$265</span>
+              </li>
+            </ul>
+            <a href="#new-arrivals" class="btn-text mt-8"
+              >Shop the pieces
+              <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i
+            ></a>
+          </div>
+          <div
+            class="grid grid-cols-6 grid-rows-[auto] gap-3 md:gap-4 lg:col-span-8"
+          >
+            <figure class="collage col-span-4 aspect-[4/3]">
+              <img
+                src="https://images.pexels.com/photos/5822658/pexels-photo-5822658.jpeg?auto=compress&cs=tinysrgb&w=1100"
+                srcset="
+                  https://images.pexels.com/photos/5822658/pexels-photo-5822658.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/5822658/pexels-photo-5822658.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/5822658/pexels-photo-5822658.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 45vw, 70vw"
+                width="1100"
+                height="825"
+                loading="lazy"
+                alt="Wide editorial frame of the golden hour look"
+                class="pos-top"
+              />
+            </figure>
+            <figure class="collage col-span-2 aspect-[2/3]">
+              <img
+                src="https://images.pexels.com/photos/5822659/pexels-photo-5822659.jpeg?auto=compress&cs=tinysrgb&w=500"
+                srcset="
+                  https://images.pexels.com/photos/5822659/pexels-photo-5822659.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/5822659/pexels-photo-5822659.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/5822659/pexels-photo-5822659.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 22vw, 30vw"
+                width="500"
+                height="750"
+                loading="lazy"
+                alt="Tall detail crop of a layered outfit"
+                class="pos-top"
+              />
+            </figure>
+            <figure class="collage col-span-2 aspect-[3/4]">
+              <img
+                src="https://images.pexels.com/photos/28809065/pexels-photo-28809065.jpeg?auto=compress&cs=tinysrgb&w=500"
+                srcset="
+                  https://images.pexels.com/photos/28809065/pexels-photo-28809065.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/28809065/pexels-photo-28809065.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/28809065/pexels-photo-28809065.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 22vw, 30vw"
+                width="500"
+                height="667"
+                loading="lazy"
+                alt="Couture-inspired casual styling"
+                class="pos-top"
+              />
+            </figure>
+            <figure class="collage col-span-4 aspect-[4/3]">
+              <img
+                src="https://images.pexels.com/photos/16948933/pexels-photo-16948933.jpeg?auto=compress&cs=tinysrgb&w=1100"
+                srcset="
+                  https://images.pexels.com/photos/16948933/pexels-photo-16948933.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                  https://images.pexels.com/photos/16948933/pexels-photo-16948933.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                  https://images.pexels.com/photos/16948933/pexels-photo-16948933.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                "
+                sizes="(min-width:1024px) 45vw, 70vw"
+                width="1100"
+                height="825"
+                loading="lazy"
+                alt="Woman in a floral dress in a calm desert landscape"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- I. Promotional sale banner -->
+      <section
+        id="sale"
+        class="sale relative isolate overflow-hidden bg-terracotta text-ivory"
+        aria-labelledby="sale-title"
+      >
+        <div class="sale-ring" aria-hidden="true"></div>
+        <div
+          class="mx-auto grid max-w-[1440px] items-center gap-8 px-5 py-20 sm:px-8 md:grid-cols-12 md:py-28"
+        >
+          <div class="md:col-span-8">
+            <p class="label-xs">Seasonal edit &nbsp;/&nbsp; Limited run</p>
+            <h2
+              id="sale-title"
+              class="font-display mt-4 text-[clamp(3.4rem,13vw,11rem)] leading-[0.88]"
+            >
+              Up to <em>40%</em> off
+            </h2>
+            <p class="mt-6 max-w-lg text-lg text-ivory/90">
+              Last season's tailoring, knitwear and outerwear, released for one
+              edit only. When it is gone, it is gone.
+            </p>
+            <a href="#new-arrivals" class="btn btn-dark mt-9"
+              >Shop the sale
+              <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i
+            ></a>
+          </div>
+          <div
+            class="sale-badge md:col-span-4 md:justify-self-end"
+            aria-hidden="true"
+          >
+            <span>Final<br />weeks</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- J. Beauty and accessories -->
+      <section
+        id="accessories"
+        class="mx-auto max-w-[1440px] px-5 py-20 sm:px-8 md:py-28"
+        aria-labelledby="beauty-title"
+      >
+        <div class="grid items-end gap-5 md:grid-cols-12">
+          <figure class="collage aspect-[4/5] md:col-span-5">
+            <img
+              src="https://images.pexels.com/photos/7749550/pexels-photo-7749550.jpeg?auto=compress&cs=tinysrgb&w=900"
+              srcset="
+                https://images.pexels.com/photos/7749550/pexels-photo-7749550.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                https://images.pexels.com/photos/7749550/pexels-photo-7749550.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                https://images.pexels.com/photos/7749550/pexels-photo-7749550.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+              "
+              sizes="(min-width:768px) 42vw, 100vw"
+              width="900"
+              height="1125"
+              loading="lazy"
+              alt="Beauty campaign portrait with soft natural light"
+              class="pos-top"
+            />
+          </figure>
+          <div class="md:col-span-7 md:pl-10">
+            <p class="label-xs text-terracotta">Beauty &amp; Accessories</p>
+            <h2
+              id="beauty-title"
+              class="font-display mt-3 text-[clamp(2.2rem,5vw,4.4rem)] leading-[1.02]"
+            >
+              Finish the look with <em>the details</em>
+            </h2>
+            <p class="mt-6 max-w-lg text-espresso/75">
+              Skin that looks like skin. Leather that softens with use. Small
+              pieces that carry the whole outfit.
+            </p>
+            <div class="mt-10 grid grid-cols-2 gap-5">
+              <figure class="collage aspect-square">
+                <img
+                  src="https://images.pexels.com/photos/13178124/pexels-photo-13178124.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  srcset="
+                    https://images.pexels.com/photos/13178124/pexels-photo-13178124.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                    https://images.pexels.com/photos/13178124/pexels-photo-13178124.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                    https://images.pexels.com/photos/13178124/pexels-photo-13178124.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                  "
+                  sizes="(min-width:768px) 20vw, 45vw"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  alt="Editorial accessory detail"
+                />
+                <figcaption class="mt-3 text-sm">
+                  Field Notes <span class="text-taupe-d">from $60</span>
+                </figcaption>
+              </figure>
+              <figure class="collage aspect-square">
+                <img
+                  src="https://images.pexels.com/photos/11414345/pexels-photo-11414345.jpeg?auto=compress&cs=tinysrgb&w=600"
+                  srcset="
+                    https://images.pexels.com/photos/11414345/pexels-photo-11414345.jpeg?auto=compress&cs=tinysrgb&w=500   500w,
+                    https://images.pexels.com/photos/11414345/pexels-photo-11414345.jpeg?auto=compress&cs=tinysrgb&w=900   900w,
+                    https://images.pexels.com/photos/11414345/pexels-photo-11414345.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w
+                  "
+                  sizes="(min-width:768px) 20vw, 45vw"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  alt="Street style close-up with styled accessories"
+                  class="pos-top"
+                />
+                <figcaption class="mt-3 text-sm">
+                  City Details <span class="text-taupe-d">from $45</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- K. Brand statement -->
+      <section class="bg-sand py-20 md:py-28" aria-labelledby="statement-title">
+        <div class="mx-auto max-w-4xl px-6 text-center">
+          <i
+            class="fa-solid fa-quote-left text-terracotta"
+            aria-hidden="true"
+          ></i>
+          <h2
+            id="statement-title"
+            class="font-display mt-6 text-[clamp(1.9rem,4.6vw,3.6rem)] leading-[1.12]"
+          >
+            Style is not what you buy. It is how you <em>decide to arrive.</em>
+          </h2>
+          <p class="mt-8 label-xs text-taupe-d">The Boutique Club manifesto</p>
+        </div>
+      </section>
+
+      <!-- L. Newsletter -->
+      <section
+        id="newsletter"
+        class="bg-espresso py-20 text-ivory md:py-24"
+        aria-labelledby="news-title"
+      >
+        <div
+          class="mx-auto grid max-w-[1440px] gap-10 px-5 sm:px-8 md:grid-cols-2 md:items-end"
+        >
+          <div>
+            <p class="label-xs text-blush">The Club letter</p>
+            <h2
+              id="news-title"
+              class="font-display mt-3 text-[clamp(2.2rem,5vw,4rem)] leading-none"
+            >
+              Be first to <em>the new edit</em>
+            </h2>
+            <p class="mt-5 max-w-md text-ivory/75">
+              One considered email a fortnight. Drops, styling notes and early
+              access.
+            </p>
+          </div>
+          <form action="#newsletter" method="get" class="news-form">
+            <label for="email" class="label-xs">Email address</label>
+            <div class="mt-3 flex flex-col gap-3 sm:flex-row">
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                placeholder="you@example.com"
+                class="field flex-1"
+              />
+              <button type="submit" class="btn btn-light justify-center">
+                Subscribe
+              </button>
+            </div>
+            <p class="mt-3 text-xs text-ivory/55">
+              Front-end demonstration only: this form is not connected to a
+              mailing list and does not store your email.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- M. Footer -->
+    <footer class="bg-ivory">
+      <div
+        class="mx-auto grid max-w-[1440px] gap-10 px-5 py-16 sm:px-8 md:grid-cols-12"
+      >
+        <div class="md:col-span-5">
+          <p class="font-display text-2xl tracking-[0.28em]">
+            BOUTIQUE <span class="text-terracotta">CLUB</span>
+          </p>
+          <p class="mt-2 label-xs text-taupe-d">The art of getting dressed</p>
+          <p class="mt-5 max-w-sm text-sm leading-relaxed text-espresso/70">
+            A contemporary boutique for fashion, beauty and accessories, built
+            for people who dress with intent.
+          </p>
+          <ul class="mt-6 flex gap-2">
+            <li>
+              <a class="social" href="#top" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a class="social" href="#top" aria-label="Pinterest"
+                ><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a class="social" href="#top" aria-label="TikTok"
+                ><i class="fa-brands fa-tiktok" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a class="social" href="#top" aria-label="YouTube"
+                ><i class="fa-brands fa-youtube" aria-hidden="true"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+        <nav aria-label="Shop" class="md:col-span-3">
+          <h2 class="label-sm text-terracotta">Shop</h2>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a class="foot-link" href="#new-arrivals">New arrivals</a></li>
+            <li><a class="foot-link" href="#collections">Collections</a></li>
+            <li>
+              <a class="foot-link" href="#accessories"
+                >Beauty &amp; accessories</a
+              >
+            </li>
+            <li><a class="foot-link" href="#sale">Sale</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Customer service" class="md:col-span-4">
+          <h2 class="label-sm text-terracotta">Customer service</h2>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a class="foot-link" href="#top">Shipping &amp; returns</a></li>
+            <li><a class="foot-link" href="#top">Size guide</a></li>
+            <li><a class="foot-link" href="#top">Care instructions</a></li>
+            <li>
+              <a class="foot-link" href="#newsletter">Contact the studio</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="border-t border-espresso/10">
+        <p
+          class="mx-auto max-w-[1440px] px-5 py-6 text-xs text-taupe-d sm:px-8"
+        >
+          &copy; 2026 Boutique Club. Student assignment, demo content only.
+          Photography via Pexels.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
