@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --ink: #172033;
+  --muted: #68738a;
+  --accent: #5b5ce2;
+  --accent-soft: #eeeeff;
+  --line: #e8eaf2;
+  --surface: #ffffff;
+  --background: #f5f6fc;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 85% 5%, #e7e8ff 0, transparent 28%),
+    var(--background);
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.65;
+}
+.page-shell {
+  width: min(1040px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 66px 0 42px;
+}
+.hero {
+  margin-bottom: 34px;
+}
+.eyebrow,
+.section-label,
+.footer-tag {
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+h1,
+h2 {
+  font-family: "Manrope", sans-serif;
+  line-height: 1.2;
+}
+h1 {
+  max-width: 760px;
+  margin: 14px 0 13px;
+  font-size: clamp(2.35rem, 6vw, 4.4rem);
+  letter-spacing: -0.055em;
+}
+h1 span {
+  color: var(--accent);
+}
+.intro {
+  max-width: 690px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 22px;
+  color: #7a8498;
+  font-size: 0.82rem;
+}
+.meta-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #36b58a;
+  box-shadow: 0 0 0 4px #dff7ed;
+}
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(35, 43, 75, 0.045);
+}
+.explanation,
+.purpose {
+  padding: 28px;
+}
+h2 {
+  margin: 10px 0 13px;
+  font-size: 1.45rem;
+  letter-spacing: -0.035em;
+}
+.panel p {
+  color: var(--muted);
+  margin: 0 0 12px;
+  font-size: 0.94rem;
+}
+code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #4d4fc9;
+  background: var(--accent-soft);
+  font-family: Consolas, monospace;
+}
+.reason-list {
+  display: grid;
+  gap: 14px;
+  padding: 0;
+  margin: 18px 0 0;
+  list-style: none;
+}
+.reason-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+.check {
+  display: grid;
+  place-items: center;
+  flex: 0 0 23px;
+  height: 23px;
+  border-radius: 8px;
+  color: #168b68;
+  background: #e5f8f1;
+  font-weight: 700;
+}
+.reason-list strong,
+.reason-list small {
+  display: block;
+}
+.reason-list strong {
+  font-size: 0.9rem;
+}
+.reason-list small {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.79rem;
+}
+.demo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 18px;
+  padding: 28px;
+}
+.demo h2 {
+  margin-bottom: 7px;
+}
+.date-display {
+  min-width: 255px;
+  padding: 19px 22px;
+  border: 1px solid #e5e5ff;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #f6f6ff, #fff);
+  text-align: right;
+}
+.date-value {
+  color: #3436a7;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+.time-value {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-variant-numeric: tabular-nums;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 18px;
+  padding: 20px 23px;
+  border: 1px dashed #d8daeb;
+  border-radius: 16px;
+}
+.console-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 43px;
+  height: 43px;
+  border-radius: 12px;
+  color: white;
+  background: #20283b;
+  font-family: monospace;
+  font-weight: 700;
+}
+.footer p {
+  flex: 1;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+.footer p strong {
+  color: var(--ink);
+}
+.footer-tag {
+  white-space: nowrap;
+  font-size: 0.62rem;
+}
+@media (max-width: 720px) {
+  .page-shell {
+    width: min(100% - 28px, 560px);
+    padding-top: 38px;
+  }
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+  .demo {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .date-display {
+    text-align: left;
+  }
+  .footer {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .footer-tag {
+    width: 100%;
+    padding-left: 59px;
+  }
+}
+@media (max-width: 420px) {
+  .explanation,
+  .purpose,
+  .demo {
+    padding: 21px;
+  }
+  h1 {
+    font-size: 2.45rem;
+  }
+}
