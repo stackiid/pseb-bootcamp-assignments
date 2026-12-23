@@ -1,0 +1,1 @@
+.ring { display: grid; place-items: center; width: 13rem; height: 13rem; border-radius: 50%; background: radial-gradient(#0b1120 62%, transparent 63%), conic-gradient(#fbbf24 var(--p, 0%), #1e293b 0); }

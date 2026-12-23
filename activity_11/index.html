@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment 1 - DOM Studio</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/bulb.css">
+  <link rel="stylesheet" href="styles/stopwatch.css">
+  <link rel="stylesheet" href="styles/clock.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+  <header class="px-6 pt-8 pb-6 text-center">
+    <h1 class="text-3xl md:text-4xl font-semibold tracking-tight">DOM Studio</h1>
+    <p class="mt-2 text-sm text-slate-400">Bulb, stopwatch and clock in vanilla JavaScript</p>
+  </header>
+
+  <main class="mx-auto grid max-w-6xl gap-5 px-4 pb-10 md:grid-cols-2 lg:grid-cols-3">
+    <section class="panel" id="bulbPanel">
+      <h2 class="panel-title">Bulb</h2>
+      <div class="stage"><div id="bulb" class="bulb" aria-hidden="true"><span class="glass"></span><span class="base"></span></div></div>
+      <p id="bulbStatus" class="text-slate-400" role="status">The light is off</p>
+      <button id="bulbBtn" class="btn btn-primary w-40" aria-pressed="false">Turn on</button>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title">Stopwatch</h2>
+      <div class="stage">
+        <div id="ring" class="ring"><output id="time" class="digits text-3xl">00:00.00</output></div>
+      </div>
+      <div class="flex gap-2">
+        <button id="dec" class="btn" aria-label="Decrease by 1 second">-1s</button>
+        <button id="inc" class="btn" aria-label="Increase by 1 second">+1s</button>
+      </div>
+      <div class="flex gap-2">
+        <button id="start" class="btn btn-primary">Start</button>
+        <button id="stop" class="btn" disabled>Stop</button>
+        <button id="reset" class="btn">Reset</button>
+      </div>
+    </section>
+
+    <section class="panel md:col-span-2 lg:col-span-1">
+      <h2 class="panel-title">Digital Clock</h2>
+      <div class="stage flex-col gap-4">
+        <time id="clock" class="digits clock">--:--:--</time>
+        <div class="track"><span id="seconds"></span></div>
+        <p id="date" class="text-slate-400"></p>
+      </div>
+      <button id="format" class="btn">Use 24-hour</button>
+    </section>
+  </main>
+
+  <script src="scripts/script.js"></script>
+  <script src="scripts/bulb.js"></script>
+  <script src="scripts/stopwatch.js"></script>
+  <script src="scripts/clock.js"></script>
+</body>
+</html>

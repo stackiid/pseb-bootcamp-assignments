@@ -1,0 +1,5 @@
+.bulb { display: flex; flex-direction: column; align-items: center; }
+.glass { width: 8rem; height: 8rem; border-radius: 50%; background: #334155; border: 2px solid #64748b; transition: background .35s, box-shadow .35s; }
+.base { width: 3.5rem; height: 3rem; margin-top: -4px; border-radius: 0 0 1rem 1rem; background: repeating-linear-gradient(#94a3b8 0 6px, #475569 6px 10px); }
+.bulb.on .glass { background: radial-gradient(circle, #fffbeb, #fbbf24 70%); border-color: #fde68a; box-shadow: 0 0 40px #fbbf24, 0 0 100px #f59e0b99; animation: flicker .4s; }
+@keyframes flicker { 40% { opacity: .5; } }

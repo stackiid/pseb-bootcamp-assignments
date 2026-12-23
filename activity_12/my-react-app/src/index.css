@@ -1,0 +1,11 @@
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; display: grid; place-items: center; padding: 1.5rem; background: radial-gradient(circle at top, #1e3a5f, #080c16 65%); color: #f1f5f9; font-family: system-ui, sans-serif; }
+.card { max-width: 34rem; padding: 3rem 2rem; text-align: center; border: 1px solid #ffffff1f; border-radius: 1.5rem; background: #ffffff0a; box-shadow: 0 30px 70px #0007; animation: rise .7s ease both; }
+.badge { font-size: .8rem; padding: .35rem .8rem; border-radius: 99px; background: #61dafb1f; color: #61dafb; }
+h1 { margin: 1.25rem 0 .75rem; font-size: clamp(2rem, 6vw, 2.8rem); }
+p { color: #94a3b8; line-height: 1.6; margin-bottom: 2rem; }
+button { font: inherit; font-weight: 600; padding: .8rem 1.5rem; border: 0; border-radius: .8rem; background: #61dafb; color: #08111f; cursor: pointer; transition: transform .15s; }
+button:hover { transform: translateY(-2px); }
+button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@keyframes rise { from { opacity: 0; translate: 0 20px; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

@@ -1,0 +1,16 @@
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background-image: radial-gradient(circle at 50% -10%, #1e293b, transparent 60%); }
+.panel { display: flex; flex-direction: column; align-items: center; gap: 1rem; padding: 1.5rem; border: 1px solid #ffffff14; border-radius: 1.5rem; background: #ffffff08; box-shadow: 0 24px 60px #0006; animation: rise .6s ease both; transition: border-color .3s, transform .3s; }
+.panel:nth-child(2) { animation-delay: .1s; }
+.panel:nth-child(3) { animation-delay: .2s; }
+.panel:hover { border-color: #ffffff30; transform: translateY(-3px); }
+.panel-title { align-self: flex-start; font-weight: 600; }
+.stage { display: flex; align-items: center; justify-content: center; min-height: 16rem; width: 100%; flex: 1; }
+.digits { font-family: ui-monospace, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.btn { padding: .65rem 1.1rem; border-radius: .8rem; border: 1px solid #ffffff1f; background: #ffffff0d; font-weight: 500; transition: transform .15s, background .2s; }
+.btn:hover:not(:disabled) { background: #ffffff1f; }
+.btn:active:not(:disabled) { transform: scale(.95); }
+.btn:focus-visible { outline: 2px solid #fbbf24; outline-offset: 3px; }
+.btn:disabled { opacity: .35; cursor: not-allowed; }
+.btn-primary, .btn-primary:hover:not(:disabled) { background: #fbbf24; color: #111827; border-color: transparent; }
+@keyframes rise { from { opacity: 0; translate: 0 16px; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
